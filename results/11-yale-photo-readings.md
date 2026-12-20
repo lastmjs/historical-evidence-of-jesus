@@ -908,3 +908,6 @@ My readings of documentary cursive are partial; they are screening notes, not ed
 | P.CtYBR inv. 5486 (yale.apis.0054860000) | Document (?); 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 4310 (yale.apis.0043100000) | Document; V–III BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 5517 (yale.apis.0055170000) | Document (?); 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 147 (yale.apis.0001470000) | Document; I BC – III AD | Full front scan (2192×2128) fetched; enhanced ×1.1; back viewed (blank). About 8 lines of faded, abraded cursive (…ϲ … ϲεψ(?)… / … / … / … / …ϲ … / …ϲ … ). Largely illegible; no overline or cross visible. | Nothing relevant (largely illegible). |
+| P.CtYBR inv. 4440 (yale.apis.0044400000) | Document; V–III BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 4298/41 (yale.apis.0042984100) | Document; V–III BC | Not read: dated wholly BC. | Skipped (BC). |
