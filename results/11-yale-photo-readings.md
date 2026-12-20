@@ -816,3 +816,8 @@ My readings of documentary cursive are partial; they are screening notes, not ed
 | P.CtYBR inv. 4480 (yale.apis.0044800000) | Document; I BC – III AD | Full front scan (4336×5453) fetched; zoomed ×0.5; back viewed (blank). A lattice of loose fibres holding about 10 lines of cursive, readable only in pieces (…ϲ … ϲτρα… / … / …ν … / …ϲ … ). No overline or cross visible. | Nothing relevant (largely illegible). |
 | P.CtYBR inv. 5528 (yale.apis.0055280000) | Document (?); 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 5805 (yale.apis.0058050000) | Uncertain genre; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 4076 (yale.apis.0040760000) | Document with witness subscriptions at the bottom; I BC – III AD | Full front scan (4354×4418) fetched; zoomed ×0.5, the subscription line at ×1.3; back viewed (blank). About 12 lines of a contract: …ϲ… / …ϲ … ὅρ… / …ν … / …ου … ἑαυτοῦ(?) κυρ(ίου) … (the guardian formula, κύριοϲ written in full, not overlined) / … / …ϲ … / … ; then subscriptions in other hands, one in large, separate, slow-writer capitals (…Π Ο Χ Α Δ Α…) and the start of another (…ϲ … / …ϲ…). No overline or cross. | Nothing relevant. |
+| P.CtYBR inv. 5520 (yale.apis.0055200000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 4444 (yale.apis.0044440000) | Document; 499–199 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 6064 (yale.apis.0060640000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 6049 (yale.apis.0060490000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
