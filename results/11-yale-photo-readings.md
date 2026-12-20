@@ -916,3 +916,9 @@ My readings of documentary cursive are partial; they are screening notes, not ed
 | P.CtYBR inv. 4234 (yale.apis.0042340000) | Document; I BC – III AD | Full front scan (4518×4856) fetched; zoomed ×0.75; back viewed. Five lines of a fluent documentary cursive: …ϲ ἀπὸ τοῦ ϲ . . π̣ / …ϲ … ὅπωϲ … / …ϲ … καὶ τὸν … / …ϲ … / … . No overline or cross. | Nothing relevant. |
 | P.CtYBR inv. 6094 (yale.apis.0060940000) | Uncertain genre; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 5838 (yale.apis.0058380000) | Uncertain genre; 332 BC – AD 30 | Not read: date range ends at AD 30. | Skipped (BC). |
+| P.CtYBR inv. 3669 (yale.apis.0036690000) | Unrelated fragments; I BC – III AD | Full front scan (5932×4928, 17 fragments) fetched; viewed at ×0.24, frs. 2 and 14 at ×0.75; back viewed. Documentary scraps. Fr. 2: ]ϲ ἀδελφοῦ(?)[ / ]ϲετ̣ι . η[ / ]φη . ϲι β[ / ]μ οὐ[ / ]τοϲ . . [ / ]ηϲ . ε . ε[ ; fr. 14: ]τ̣ηναι[ / ]πλει[ / ]κα . δι[ / ]ϲ ἐτύχο̣[ / ]ϲ μαι . ϲ̣ιν[ / ]ϲ ϲοι[ … / ]ϲ ἀπ̣ο . . [ — ordinary words; χ in ἐτύχο- is not overlined. No cross. | Nothing relevant. |
+| P.CtYBR inv. 3615/41 (yale.apis.0036154100) | Business correspondence; V–III BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 5544 (yale.apis.0055440000) | Uncertain genre; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 5487 (yale.apis.0054870000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 6048 (yale.apis.0060480000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 239 (yale.apis.0002390000) | Document (?); V–III BC | Not read: dated wholly BC. | Skipped (BC). |
