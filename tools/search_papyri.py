@@ -36,7 +36,7 @@ print(f"HGV records: {len(hgv)}", file=sys.stderr)
 # 2. DDbDP texts
 n = kept = undated = 0
 with open(out, "w") as fo:
-    for dp, _, fs in os.walk(os.path.join(root_dir, "DDB_EpiDoc_XML")):
+    for dp, _, fs in os.walk(os.path.join(root_dir, sys.argv[4] if len(sys.argv) > 4 else "DDbDP")):
         for fn in fs:
             if not fn.endswith(".xml"):
                 continue
