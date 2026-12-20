@@ -12,7 +12,9 @@ done_path = os.path.join(outdir, "index.jsonl")
 done = set()
 if os.path.exists(done_path):
     for l in open(done_path):
-        done.add(json.loads(l)["id"])
+        j = json.loads(l)
+        if "error" not in j:
+            done.add(j["id"])
 
 def get(url, binary=False):
     for i in range(4):
@@ -47,7 +49,8 @@ with open(done_path, "a") as idx:
             break
         n += 1
         try:
-            _, final = get(r["imgs"][0]); time.sleep(1)
+            h = r["imgs"][0].split("hdl.handle.net/")[-1]
+            final = get("https://hdl.handle.net/api/handles/" + h)[0]
             m = re.search(r"catalog/(\d+)", final)
             if not m:
                 idx.write(json.dumps(dict(id=r["id"], error="no catalog id", final=final)) + "\n"); continue
