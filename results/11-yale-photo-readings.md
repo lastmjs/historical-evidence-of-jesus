@@ -903,3 +903,8 @@ My readings of documentary cursive are partial; they are screening notes, not ed
 | P.CtYBR inv. 4429/42 (yale.apis.0044294200) | Document; V–III BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 5519 (yale.apis.0055190000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 6070 (yale.apis.0060700000) | Uncertain genre; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 1617/42 (yale.apis.0016174200) | Document (back of inv. 1617); I BC – III AD | Only one image ("1617 BACK"); full scan (3890×5929) viewed at ×0.31, central area enhanced ×0.5. Very faint, abraded lines of cursive in two columns (…ϲ … / …ϲ … / … / … ; lower left …ϲ … / …ϲ . . . ). Largely illegible; no overline or cross visible. | Nothing relevant (largely illegible). |
+| P.CtYBR inv. 4161/42 (yale.apis.0041614200) | Document (back of inv. 4161); I BC – III AD | Only one image ("4161 BACK"); full scan (4248×5200) viewed at ×0.6. Two short lines of cursive (…ϲ . ϲ… / …ϲ κ̣ . ) with a line-filler, and a few letters on a detached strip at the right. No overline or cross. | Nothing relevant. |
+| P.CtYBR inv. 5486 (yale.apis.0054860000) | Document (?); 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 4310 (yale.apis.0043100000) | Document; V–III BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 5517 (yale.apis.0055170000) | Document (?); 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
