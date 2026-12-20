@@ -740,3 +740,6 @@ My readings of documentary cursive are partial; they are screening notes, not ed
 | P.CtYBR inv. 666 (yale.apis.0006660000) | Contract of sale; 199–100 BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 3625 (yale.apis.0036250000) | Petition to the King (enteuxis) with docket; 299–200 BC | Not read: dated wholly BC. | Skipped (BC). |
 | P.CtYBR inv. 4257/42 (yale.apis.0042574200) | Document; 199–100 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 981/42 (yale.apis.0009814200) | Account of money; I BC – III AD | Only one image ("981 BACK"); full scan (2220×2264, 2 fragments) viewed at ×0.6. Very dark, frayed fragments; on fr. (1) a few lines of cursive are faintly visible against the dark surface but no letters can be made out. | Unread (needs multispectral). |
+| P.CtYBR inv. 4259 (yale.apis.0042590000) | Petition to Deme[…], hypomnema form; 299–200 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 4327 (yale.apis.0043270000) | Document; 299–200 BC | Not read: dated wholly BC. | Skipped (BC). |
