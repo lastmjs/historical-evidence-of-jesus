@@ -19,3 +19,14 @@ Searched, with every hit read by eye:
 2. unpublished papyri and ostraca, which exist as images only;
 3. Aramaic and Hebrew documents not in open corpora (CIIP, Judean Desert);
 4. reinterpretation: a known text whose relevance was missed. This includes the late traditions of rabbinic literature, searched next as Period 2/3 material.
+
+## 2026-12-20 — Periods 2–3 started
+
+- 08: Rabbinic literature, 350 Hebrew texts. Only the catalogued Yeshu, Ben Stada / Ben Pandera and Jacob of Kefar Sekhania passages.
+- 09: Papyri AD 150–300. Only the known "Christian" documents P.Oxy. 3035 and 3119. Dead ends listed: PHI blocked; Herculaneum not yet readable at scale; Ancient Lives unpublished data not released.
+
+**Where a real find could still come from.** This needs access or compute that an open-data search cannot supply:
+1. Unpublished papyri and ostraca in museum stores (Oxford, Berlin, Vienna, Florence, Cairo, Michigan). They need images plus a papyrologist, or a reliable OCR model run over unpublished image sets.
+2. The unread Herculaneum scrolls.
+3. Manuscript variants of rabbinic texts.
+4. Non-open epigraphic corpora: PHI by hand, CIIP volumes, and Aramaic ostraca.
