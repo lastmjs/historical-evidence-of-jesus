@@ -206,3 +206,6 @@ My readings of documentary cursive are partial; they are screening notes, not ed
 | P.CtYBR inv. 4709 (yale.apis.0047090000) | Document, I BC – III AD | Front zoomed ×1.0. Six lines of a clear, rounded documentary hand: ]ἐπὶ τῆς … ὁ δὲ …ος … / ]…ωνι ὅπως τιμῶν(?) προσαβολ…(?) … / ]…ς τοῦ … …κατ… …κωμο… …σο / ]…ν… …ι… …μη… / ]…ς τὸ προστ…(?) … …ου… …ους / ]… … …ν… …ν…. This is the middle of a letter or petition. No nomina sacra, cross or Jewish name. Back (×0.4): blank. | Nothing relevant. |
 | P.CtYBR inv. 6071 (yale.apis.0060710000) | Document, 332–30 BC | — | Skipped (BC). |
 | P.CtYBR inv. 4378 (yale.apis.0043780000) | Unrelated fragments, 499–199 BC | — | Skipped (BC). |
+| P.CtYBR inv. 3588 (yale.apis.0035880000) | Contract (?) with Greek subscription, 499–199 BC | — | Skipped (BC). |
+| P.CtYBR inv. 5727 (yale.apis.0057270000) | Uncertain genre, 332–30 BC | — | Skipped (BC). |
+| P.CtYBR inv. 5284 (yale.apis.0052840000) | Document, 332–30 BC | — | Skipped (BC). |
