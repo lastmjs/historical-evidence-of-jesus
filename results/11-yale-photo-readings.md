@@ -558,3 +558,6 @@ My readings of documentary cursive are partial; they are screening notes, not ed
 | P.CtYBR inv. 4095/41 (yale.apis.0040954100) | Document; I BC – III AD | Full scan (4258×4691, one image) fetched; zoomed ×0.35. A tall strip with about 30 lines of ink so abraded that only isolated letters remain. No overline, cross or Jewish name visible. | Nothing relevant (largely illegible). |
 | P.CtYBR inv. 5265 (yale.apis.0052650000) | Document (?); AD 30–300 | Full front scan (5616×3744) fetched; zoomed ×0.9; back viewed (blank). A scrap about 3×2 cm with a blotch and one line of cursive (]…ιοι…ιεσ…). No overline, cross or Jewish name. | Nothing relevant. |
 | P.CtYBR inv. 4265/42 (yale.apis.0042654200) | Document; I BC – III AD | Full scan (4860×5335, one image, labelled "back") fetched; zoomed ×0.5. Five or six holed lines of large letters with figures (]…ιεσ…ιαι… / ]ηβ… ζ… κ / ]…ιατ… / … ) — an account or list. No overline, cross or Jewish name. | Nothing relevant. |
+| P.CtYBR inv. 4446 (yale.apis.0044460000) | Document; 499–199 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 5501 (yale.apis.0055010000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
+| P.CtYBR inv. 5457 (yale.apis.0054570000) | Document; 332–30 BC | Not read: dated wholly BC. | Skipped (BC). |
