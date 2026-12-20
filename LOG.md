@@ -30,3 +30,10 @@ Searched, with every hit read by eye:
 2. The unread Herculaneum scrolls.
 3. Manuscript variants of rabbinic texts.
 4. Non-open epigraphic corpora: PHI by hand, CIIP volumes, and Aramaic ostraca.
+
+## 2026-12-20 — Access-dependent frontiers (user's Chrome)
+
+- **Friedberg / Hachi Garsinan:** the user chose to skip it for now.
+- **PHI Greek Inscriptions:** the site requires agreeing to a personal-study licence first. Explained to the user; waiting for their decision.
+- **Berlin Papyrus Database:** no lead (results/10).
+- **Herculaneum:** still only philosophy has been read (results/10).
